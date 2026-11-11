@@ -1,3 +1,14 @@
+> **CultureReset fork of [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy).** Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/ever-co/ever-gauzy).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Ever Gauzy Platform
 
 [uri_gauzy]: https://gauzy.co
